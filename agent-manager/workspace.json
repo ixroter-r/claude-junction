@@ -70,6 +70,42 @@
       "status": "approved",
       "created": 1797177298,
       "result": ""
+    },
+    {
+      "id": "c92644fb73",
+      "title": "Frontend",
+      "prompt": "Build a responsive login and registration website using React and Vite. Include form validation, loading states, error messages, JWT authentication integration and a protected dashboard. Use these API endpoints: POST /api/auth/register, POST /api/auth/login, GET /api/auth/me. Coordinate with the backend agent through the shared API contract. Do not create a backend or database.",
+      "agent_id": "0bbd7a4a46",
+      "status": "approved",
+      "created": 1797178948,
+      "result": ""
+    },
+    {
+      "id": "63f365e84f",
+      "title": "Backend",
+      "prompt": "Build a Node.js Express authentication API using Mongoose, bcrypt and JWT. Implement POST /api/auth/register, POST /api/auth/login and GET /api/auth/me. Connect to mongodb://mongo:27017/authapp. Add input validation, password hashing, secure error handling and authentication middleware. Coordinate the API contract with the frontend agent. Do not create a frontend or Docker infrastructure.",
+      "agent_id": "e5b5af4e9e",
+      "status": "approved",
+      "created": 1797178966,
+      "result": ""
+    },
+    {
+      "id": "92d412d072",
+      "title": "Infrastructure",
+      "prompt": "Create Docker Compose infrastructure for exactly three services: frontend, backend and mongo. Use MongoDB 7 with a persistent volume. Configure networking, environment variables, health checks where appropriate, and development startup. Ensure the backend uses mongodb://mongo:27017/authapp. Do not add Redis, Nginx or any other containers. Do not add Redis, Nginx or any other containers. Coordinate with the other two agents.",
+      "agent_id": "0bbd7a4a46",
+      "status": "queued",
+      "created": 1797178983,
+      "result": ""
+    },
+    {
+      "id": "6d5eff0622",
+      "title": "Infrastructre",
+      "prompt": "Create Docker Compose infrastructure for exactly three services: frontend, backend and mongo. Use MongoDB 7 with a persistent volume. Configure networking, environment variables, health checks where appropriate, and development startup. Ensure the backend uses mongodb://mongo:27017/authapp. Do not add Redis, Nginx or any other containers. Do not add Redis, Nginx or any other containers. Coordinate with the other two agents.",
+      "agent_id": "a77c806e00",
+      "status": "approved",
+      "created": 1797178996,
+      "result": ""
     }
   ],
   "messages": [
@@ -82,5 +118,5 @@
       "created": 1797176894
     }
   ],
-  "updated": 1797177318
+  "updated": 1797179049
 }
